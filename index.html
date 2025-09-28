@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/png" href="Assets/faviconV2.png">
+    <link rel="stylesheet" href="style.css">
+    <link
+    href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css"
+    rel="stylesheet"
+/>
+    <title>Gyanotsav-2025</title>
+</head>
+
+<body>
+    <nav>
+        <img src="https://www.gyanotsav.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Flogo-gyanotsav.42deba74.png&w=3840&q=75"
+            alt="Gyanotsav-2025">
+        <button class="nav-btn">Alumni Meet 2024</button>
+        <i class="ri-menu-fill mobile-menu-toggle"></i>
+    </nav>
+    
+    <!-- Mobile Navigation Menu -->
+    <div class="mobile-nav" id="mobileNav">
+        <div class="mobile-nav-content">
+            <div class="mobile-nav-header">
+                <img src="https://www.gyanotsav.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Flogo-gyanotsav.42deba74.png&w=3840&q=75"
+                    alt="Gyanotsav-2025" class="mobile-nav-logo">
+                <i class="ri-close-line mobile-nav-close"></i>
+            </div>
+            <div class="mobile-nav-links">
+                <a href="/" class="mobile-nav-link">Home</a>
+                <a href="/events" class="mobile-nav-link">Events</a>
+                <a href="/schedule" class="mobile-nav-link">Schedule</a>
+                <a href="/gallery" class="mobile-nav-link">Gallery</a>
+                <a href="/contact" class="mobile-nav-link">Contact Us</a>
+                <a href="/about" class="mobile-nav-link">About</a>
+            </div>
+            <div class="mobile-nav-footer">
+                <button class="mobile-nav-btn">Alumni Meet 2024</button>
+            </div>
+        </div>
+    </div>
+    <section id="hero">
+        <div class="payment-card">
+            <div class="card-content">
+                <h3>Payment Status</h3>
+                <br>
+                <div class="payment-message">
+                    Your payment has been successfully completed!<br>
+                    The details of your transaction are as follows:
+                    <div class="transaction-details">
+                        <br>
+                        Name - Gangaram <br>
+                        Email - cse24_gangaram@ggct.co.in<br>
+                        Contact - 9302211620<br>
+                        Event - Dholida 3.0 General Entry<br>
+                        Amount Paid - ₹250
+                        <div>Issued To - Gangaram </div>
+                        <div>Enrollment No. - 0208cs241069</div>
+                        <div>Branch - CSE</div>
+                        College - GGCT<br>
+                        The payment was made on Fri Sep 26 2025 18:52:47 <br>
+                    </div>
+                    We appreciate your participation and look forward to seeing you at the event!
+                </div>
+                <div class="action-buttons">
+                    <div class="button-container">
+                        <a href="Assets/E-PASS-GYANOTSAV-2025-Gangaram.pdf" download="E-PASS-GYANOTSAV-2025-Gangaram.pdf" class="download-btn" role="button">Download
+                            E-Pass</a>
+                        <button class="email-btn" role="button">Send Via Mail</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <footer>
+        <div class="footer-container">
+            <div class="footer-content">
+                <a href="https://gyanotsav.com" class="footer-logo">
+                    <img alt="Gyanotsav Logo" loading="lazy" width="300" height="300" decoding="async" class="logo-img"
+                        src="https://www.gyanotsav.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Flogo-gyanotsav.42deba74.png&w=3840&q=75">
+                </a>
+                <ul class="footer-links">
+                    <li><a href="/contact-us" class="footer-link">Contact Us</a></li>
+                    <li class="support-info">
+                        <p>For payments/pass issues, contact at</p>
+                        <a href="mailto:support@gyanotsav.com" class="support-email">support@gyanotsav.com</a>
+                    </li>
+                </ul>
+            </div>
+            <hr class="footer-divider">
+            <span class="footer-copyright">
+                © 2024 <a href="https://gyanotsav.com" class="copyright-link">Gyanotsav</a>. All Rights Reserved.
+            </span>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile Navigation Toggle
+        const mobileMenuToggle = document.querySelector('.mobile-menu-toggle');
+        const mobileNav = document.getElementById('mobileNav');
+        const mobileNavClose = document.querySelector('.mobile-nav-close');
+
+        // Open mobile menu
+        mobileMenuToggle.addEventListener('click', () => {
+            mobileNav.classList.add('active');
+            document.body.style.overflow = 'hidden'; // Prevent background scrolling
+        });
+
+        // Close mobile menu
+        mobileNavClose.addEventListener('click', () => {
+            mobileNav.classList.remove('active');
+            document.body.style.overflow = 'auto'; // Restore scrolling
+        });
+
+        // Close mobile menu when clicking outside
+        mobileNav.addEventListener('click', (e) => {
+            if (e.target === mobileNav) {
+                mobileNav.classList.remove('active');
+                document.body.style.overflow = 'auto';
+            }
+        });
+
+        // Close mobile menu when clicking on nav links
+        const mobileNavLinks = document.querySelectorAll('.mobile-nav-link');
+        mobileNavLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                mobileNav.classList.remove('active');
+                document.body.style.overflow = 'auto';
+            });
+        });
+    </script>
+</body>
+
+</html>
